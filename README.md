@@ -8,4 +8,4 @@ You'll find a slightly strange mix here: small tools that remove everyday fricti
 
 These days, my work sits mostly around digital transformation, product thinking, AI, behavioral science, and organizational change.
 
-[Website](https://fabianbeiner.de) · [LinkedIn](https://www.linkedin.com/in/fabianbeiner/)
+[LinkedIn](https://www.linkedin.com/in/fabianbeiner/)
