@@ -1,11 +1,24 @@
-# Hi, I'm Fabian.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="I like complicated problems. And solutions that make life simpler." src="./assets/header-light.svg" width="100%">
+</picture>
 
-I work on digital transformation and change, usually where the problem is still unclear or something has become unnecessarily complicated.
+Hi, I'm **Fabian** — based in Berlin, working at the intersection of digital transformation, product thinking, and software.
 
-I've spent more than 20 years around software and technology, so I still build things myself when that's the fastest way to understand, test, or solve a problem.
+I've spent more than 20 years around technology, from writing code and running an engineering department to leading organizational change. I still build things myself whenever that's the fastest way to understand, test, or solve a problem.
+
+### What I'm up to
+
+- **Building** [SendPling](https://sendpling.com) — B2B SaaS for RCS Business Messaging.
+- **Running** [EverChanging](https://everchang.ing) & [hack.institute](https://hack.institute) — helping organizations navigate digital transformation, innovation, and change.
+- **Teaching** Entrepreneurship & Innovation as a guest lecturer at [ISM University](https://www.ism.lt).
+- **Exploring** AI, applied behavioral science, and practical prototyping.
+
+### On GitHub
 
 You'll find a slightly strange mix here: small tools that remove everyday friction, older open-source projects, experiments, and whatever problem annoyed me enough to build something for it.
 
-These days, my work sits mostly around digital transformation, product thinking, AI, behavioral science, and organizational change.
+---
 
-[LinkedIn](https://www.linkedin.com/in/fabianbeiner/)
+[LinkedIn](https://www.linkedin.com/in/fabianbeiner/) · [EverChanging](https://everchang.ing) · [SendPling](https://sendpling.com)
